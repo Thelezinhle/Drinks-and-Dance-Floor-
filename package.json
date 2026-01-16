@@ -1,0 +1,38 @@
+{
+    "name": "drinks-on-the-dance-floor",
+    "version": "0.1.0",
+    "description": "Real-time drinks delivery platform with moving target tracking",
+    "private": true,
+    "workspaces": [
+        "backend",
+        "mobile",
+        "shared"
+    ],
+    "scripts": {
+        "install-all": "npm install",
+        "dev": "npm run dev --workspaces",
+        "dev:backend": "npm run dev -w backend",
+        "dev:mobile": "npm run dev -w mobile",
+        "build": "npm run build --workspaces",
+        "build:backend": "npm run build -w backend",
+        "build:mobile": "npm run build -w mobile",
+        "test": "npm run test --workspaces",
+        "test:backend": "npm run test -w backend",
+        "test:mobile": "npm run test -w mobile",
+        "lint": "npm run lint --workspaces",
+        "format": "npm run format --workspaces"
+    },
+    "keywords": [
+        "delivery",
+        "real-time-tracking",
+        "location-services",
+        "nightlife",
+        "events"
+    ],
+    "author": "Thelezinhle",
+    "license": "MIT",
+    "engines": {
+        "node": ">=18.0.0",
+        "npm": ">=9.0.0"
+    }
+}

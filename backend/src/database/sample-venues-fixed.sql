@@ -1,0 +1,202 @@
+-- Sample Venues for Drinks & Dance Floor App
+-- This script adds test venues to the database
+-- Run this in Supabase SQL Editor
+
+-- ⚠️ IMPORTANT: Before running this script:
+-- 1. Go to Table Editor → users table
+-- 2. Copy any user ID (the UUID in the 'id' column)
+-- 3. Replace 'YOUR_USER_ID_HERE' below with your actual UUID
+
+-- Example: If your user ID is: 12345678-abcd-1234-abcd-123456789012
+-- Replace: 'YOUR_USER_ID_HERE' with: '12345678-abcd-1234-abcd-123456789012'
+
+INSERT INTO venues (
+    name, 
+    description, 
+    address, 
+    city, 
+    latitude, 
+    longitude, 
+    capacity, 
+    venue_type, 
+    tier, 
+    owner_id,
+    phone,
+    website,
+    hours_open,
+    hours_close,
+    active
+) VALUES 
+(
+    'The Blue Room',
+    'Premium nightclub with live DJ and dance floor',
+    '123 Main Street',
+    'New York',
+    40.7580,
+    -73.9855,
+    500,
+    'nightclub',
+    'premium',
+    'YOUR_USER_ID_HERE',
+    '+1 (555) 123-4567',
+    'www.theblueroom.com',
+    '10:00 PM',
+    '4:00 AM',
+    true
+),
+(
+    'The Golden Bar',
+    'Cozy cocktail bar with craft drinks and lounge seating',
+    '456 Oak Avenue',
+    'New York',
+    40.7489,
+    -73.9680,
+    150,
+    'bar',
+    'standard',
+    'YOUR_USER_ID_HERE',
+    '+1 (555) 234-5678',
+    'www.thegoldenbar.com',
+    '5:00 PM',
+    '2:00 AM',
+    true
+),
+(
+    'Rhythm & Beats',
+    'High-energy nightclub with multiple dance floors and VIP sections',
+    '789 Broadway',
+    'New York',
+    40.7505,
+    -73.9972,
+    800,
+    'nightclub',
+    'premium',
+    'YOUR_USER_ID_HERE',
+    '+1 (555) 345-6789',
+    'www.rhythmandbeats.com',
+    '9:00 PM',
+    '5:00 AM',
+    true
+),
+(
+    'The Vault',
+    'Underground speakeasy with craft beer and whiskey selection',
+    '321 5th Avenue',
+    'New York',
+    40.7614,
+    -73.9776,
+    200,
+    'bar',
+    'standard',
+    'YOUR_USER_ID_HERE',
+    '+1 (555) 456-7890',
+    'www.thevault.bar',
+    '6:00 PM',
+    '1:00 AM',
+    true
+),
+(
+    'Sunset Lounge',
+    'Rooftop bar with panoramic views and tropical vibes',
+    '555 Sunset Boulevard',
+    'Los Angeles',
+    34.0522,
+    -118.2437,
+    300,
+    'bar',
+    'premium',
+    'YOUR_USER_ID_HERE',
+    '+1 (555) 567-8901',
+    'www.sunsetlounge.com',
+    '4:00 PM',
+    '2:00 AM',
+    true
+),
+(
+    'Electric Dreams',
+    'Modern nightclub with electronic music and light shows',
+    '777 Hollywood Boulevard',
+    'Los Angeles',
+    34.1016,
+    -118.3329,
+    600,
+    'nightclub',
+    'premium',
+    'YOUR_USER_ID_HERE',
+    '+1 (555) 678-9012',
+    'www.electricdreams.club',
+    '10:00 PM',
+    '4:00 AM',
+    true
+),
+(
+    'The Jazz Corner',
+    'Intimate jazz club with live performances and craft cocktails',
+    '999 Bourbon Street',
+    'New Orleans',
+    29.9576,
+    -90.0641,
+    180,
+    'concert_venue',
+    'standard',
+    'YOUR_USER_ID_HERE',
+    '+1 (555) 789-0123',
+    'www.jazzycorner.com',
+    '7:00 PM',
+    '3:00 AM',
+    true
+),
+(
+    'Miami Heat Club',
+    'Tropical nightclub with Caribbean vibes and dance shows',
+    '1111 Ocean Drive',
+    'Miami',
+    25.7814,
+    -80.1309,
+    700,
+    'nightclub',
+    'premium',
+    'YOUR_USER_ID_HERE',
+    '+1 (555) 890-1234',
+    'www.miamiheat.club',
+    '11:00 PM',
+    '5:00 AM',
+    true
+),
+(
+    'Downtown Brewpub',
+    'Craft brewery with local beers and casual atmosphere',
+    '2222 Market Street',
+    'San Francisco',
+    37.7749,
+    -122.4194,
+    250,
+    'bar',
+    'standard',
+    'YOUR_USER_ID_HERE',
+    '+1 (555) 901-2345',
+    'www.downtownbrewpub.com',
+    '12:00 PM',
+    '11:00 PM',
+    true
+),
+(
+    'Neon Nights',
+    'Cyberpunk-themed club with electronic music and VR experiences',
+    '3333 Rainbow Avenue',
+    'Chicago',
+    41.8781,
+    -87.6298,
+    550,
+    'nightclub',
+    'premium',
+    'YOUR_USER_ID_HERE',
+    '+1 (555) 012-3456',
+    'www.neonnights.club',
+    '9:00 PM',
+    '4:00 AM',
+    true
+);
+
+-- Verify the data was inserted
+SELECT COUNT(*) as venue_count FROM venues WHERE active = true;
